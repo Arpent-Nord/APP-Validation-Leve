@@ -120,6 +120,7 @@ Un guide illustré est disponible : `guide.html` (bouton Documentation de la Bo�
 | v9.17 | 2026-11-19 | Fond d'ortho / imagerie sous la vue des points d'intérêt ; secteur marqué (cercle rouge, étoile) sur la vue générale ; case devant chaque titre de l'aperçu pour afficher / cacher la section |
 | v9.18 | 2026-11-19 | Fond → « Dossier de tuiles » : index des tuiles (INDEX_TUILES.csv ou .jgw), choix automatique de l'ortho qui couvre le levé, chargement des seules tuiles utiles ; « Charger les tuiles de la vue », « Une tuile de plus autour », choix d'une autre ortho, aperçu complet ; contour des tuiles non chargées (plan seulement) ; dossier retenu (Chrome / Edge) |
 | v9.19 | 2026-11-19 | Dossier de tuiles : ortho la plus récente d'abord, point par point (une plus ancienne ne comble que les trous) ; tuiles superposées par date, la plus récente par-dessus ; « tuiles de la vue » prend la plus récente par case ; liste des orthos triée par date |
+| v9.20 | 2026-12-14 | Boîte des outils (LIER 2 PTS, FERMER, ANALYSE…) réductible : sur téléphone, réduite d'office au message sur 2 lignes + boutons, en bas du plan ; « Détails ▴ » réaffiche les choix et le code de liaison ; état retenu sur l'appareil |
 
 ## 9. Responsables
 
